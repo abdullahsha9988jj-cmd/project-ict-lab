@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Portfolio</title>
+
+<style>
+body{
+margin:0;
+font-family:Arial;
+transition:0.3s;
+background:#f5f5f5;
+color:#333;
+}
+
+/* Header */
+header{
+background:#111;
+color:white;
+padding:15px;
+text-align:center;
+}
+
+nav a{
+color:white;
+margin:10px;
+text-decoration:none;
+}
+
+/* Sections */
+section{
+padding:60px 20px;
+text-align:center;
+}
+
+/* Home */
+#home{
+background:#007bff;
+color:white;
+}
+
+/* Cards */
+.card{
+background:white;
+padding:20px;
+margin:10px;
+display:inline-block;
+border-radius:10px;
+width:200px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Contact */
+input, textarea{
+width:80%;
+padding:10px;
+margin:10px;
+}
+
+/* Button */
+button{
+padding:10px 20px;
+background:#007bff;
+color:white;
+border:none;
+cursor:pointer;
+}
+
+/* Dark Mode */
+.dark{
+background:#111;
+color:white;
+}
+
+.dark .card{
+background:#222;
+color:white;
+}
+
+.toggle{
+position:fixed;
+top:10px;
+right:10px;
+}
+</style>
+</head>
+
+<body>
+
+<button class="toggle" onclick="darkMode()">🌙</button>
+
+<header>
+<h1>My Portfolio</h1>
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section id="home">
+<h2>Hello, I'm a syed abdullah shah</h2>
+<p>I build modern websites using HTML, CSS & JavaScript</p>
+</section>
+
+<section id="about">
+<h2>About Me</h2>
+<p>I am a Computer Science student learning web development.</p>
+</section>
+
+<section id="skills">
+<h2>My Skills</h2>
+
+<div class="card">HTML</div>
+<div class="card">CSS</div>
+<div class="card">JavaScript</div>
+<div class="card">GitHub</div>
+
+</section>
+
+<section id="contact">
+<h2>Contact Me</h2>
+<input type="text" placeholder="Your Name"><br>
+<input type="email" placeholder="Your Email"><br>
+<textarea rows="5" placeholder="Message"></textarea><br>
+<button onclick="send()">Send</button>
+</section>
+
+<script>
+function darkMode(){
+document.body.classList.toggle("dark");
+}
+
+function send(){
+alert("Message Sent Successfully!");
+}
+</script>
+
+</body>
+</html>
