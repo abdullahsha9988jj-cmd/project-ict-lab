@@ -1,1 +1,2 @@
 # project-ict-lab
+This portfolio website is a simple and effective way to present personal information, skills, and contact details using basic web technologies like HTML, CSS, and JavaScript. It provides a clean layout with different sections for easy navigation, making it user-friendly and visually organized. Features like dark mode and a contact form enhance user experience and interactivity. Overall, this project demonstrates fundamental web development skills and serves as a strong starting point for building more advanced and professional websites in the future.
